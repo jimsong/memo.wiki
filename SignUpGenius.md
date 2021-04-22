@@ -1,7 +1,7 @@
 # SignUpGenius
 
 ## Logging in
-In order to manage your existing swim reservations, you need to be logged in. You **must** log in with the same email address that you made the reservations with. If you have not created an account already, register [here](https://www.signupgenius.com/register).
+In order to manage your existing swim reservations, you need to be logged in to SignUpGenius. You **must** log in with the same email address that you made the reservations with. If you have not created an account already, register [here](https://www.signupgenius.com/register).
 
 ## Canceling an existing reservation
 To cancel an existing registration, make sure you are [logged in](#logging-in).
