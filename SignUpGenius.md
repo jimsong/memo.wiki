@@ -9,7 +9,7 @@ To cancel an existing registration, make sure you are [logged in](#logging-in).
 ### Mobile
 1. Make sure you are [logged in](#logging-in)
 1. Go to your [Sign Ups page](https://m.signupgenius.com/#!/mySignUps)
-1. Under `Items I Signed Up For`, find the reservation you want to cancel and click the pencil icon\
+1. Under `Items I've Signed Up For`, find the reservation you want to cancel and click the pencil icon\
    <img src=https://github.com/jimsong/memo/blob/main/images/sug-signup-cancel-mobile.jpeg width=390px>\
    You will be taken to the weekly signup page
 1. Find the reservation you want to cancel and click the `x` icon below it\
