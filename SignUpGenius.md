@@ -4,7 +4,7 @@ In order to manage your existing swim reservations, you need to be logged in to 
 # Canceling an existing reservation
 To cancel an existing registration, make sure you are [logged in](#logging-in).
 
-## Mobile
+## Mobile Browser
 1. Make sure you are [logged in](#logging-in)
 1. Go to your [Sign Ups page](https://m.signupgenius.com/#!/mySignUps)
 1. Under `Items I've Signed Up For`, find the reservation you want to cancel and click the pencil icon\
