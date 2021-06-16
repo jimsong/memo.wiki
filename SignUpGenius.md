@@ -24,9 +24,17 @@ To cancel an existing registration, you must be [logged in](#logging-in). Using 
 1. On the confirmation page, tap `YES - DELETE`
 
 
-
 # Give someone your reservation
 To give someone your reservation, you must be [logged in](#logging-in). Using a computer is highly recommended as the steps are much simpler than with a phone browser. Note that the reservation will still count against **your** signup limit.
+
+## Computer
+1. Make sure you are [logged in](#logging-in)
+1. Go to your [account page](https://www.signupgenius.com/myaccount)
+1. Under `Items I Signed Up For`, find the reservation you want to give and click the `pencil` icon\
+   <img src=https://github.com/jimsong/memo/blob/main/images/sug-signup-edit.png width=729px>
+1. Check `Display an alternate name on the sign up` and enter the name of the person you are giving the reservation to\
+   <img src=https://github.com/jimsong/memo/blob/main/images/sug-alternate-name.png width=687px>
+1. Click `Update My Sign Up`
 
 ## Mobile browser
 1. Make sure you are [logged in](#logging-in)
@@ -40,11 +48,3 @@ To give someone your reservation, you must be [logged in](#logging-in). Using a 
    <img src=https://github.com/jimsong/memo/blob/main/images/sug-alternate-name.png width=687px>
 1. Tap `Update My Sign Up`
 
-## Computer
-1. Make sure you are [logged in](#logging-in)
-1. Go to your [account page](https://www.signupgenius.com/myaccount)
-1. Under `Items I Signed Up For`, find the reservation you want to give and click the `pencil` icon\
-   <img src=https://github.com/jimsong/memo/blob/main/images/sug-signup-edit.png width=729px>
-1. Check `Display an alternate name on the sign up` and enter the name of the person you are giving the reservation to\
-   <img src=https://github.com/jimsong/memo/blob/main/images/sug-alternate-name.png width=687px>
-1. Click `Update My Sign Up`
