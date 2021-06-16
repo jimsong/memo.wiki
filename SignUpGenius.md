@@ -4,7 +4,7 @@ In order to manage your existing swim reservations, you need to be logged in to 
 # Canceling an existing reservation
 **DO NOT USE THE MOBILE APP!** It does not offer the ability to cancel reservations.
 
-To cancel an existing registration, you must be [logged in](#logging-in). Using a computer is highly recommended as the steps are much simpler than with a phone browser.
+To cancel an existing reservation, you must be [logged in](#logging-in). Using a computer is highly recommended as the steps are much simpler than with a phone browser.
 
 ## Computer
 1. Make sure you are [logged in](#logging-in)
