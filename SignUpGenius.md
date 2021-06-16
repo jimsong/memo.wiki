@@ -2,7 +2,16 @@
 In order to manage your existing swim reservations, you need to be logged in to SignUpGenius. You **must** log in with the same email address that you made the reservations with. If you have not created an account already, register [here](https://www.signupgenius.com/register).
 
 # Canceling an existing reservation
-To cancel an existing registration, you must be [logged in](#logging-in).
+**DO NOT USE THE MOBILE APP!** It does not offer the ability to cancel reservations.
+
+To cancel an existing registration, you must be [logged in](#logging-in). Using a computer is highly recommended as the steps are much simpler than with a phone browser.
+
+## Computer
+1. Make sure you are [logged in](#logging-in)
+1. Go to your [account page](https://www.signupgenius.com/myaccount)
+1. Under `Items I Signed Up For`, find the reservation you want to cancel and click the `x` icon\
+   <img src=https://github.com/jimsong/memo/blob/main/images/sug-signup-cancel.png width=743px>
+1. On the confirmation page, click `YES - DELETE`
 
 ## Mobile browser
 1. Make sure you are [logged in](#logging-in)
@@ -14,15 +23,10 @@ To cancel an existing registration, you must be [logged in](#logging-in).
    <img src=https://github.com/jimsong/memo/blob/main/images/sug-week-cancel.png width=540px>
 1. On the confirmation page, tap `YES - DELETE`
 
-## Computer
-1. Make sure you are [logged in](#logging-in)
-1. Go to your [account page](https://www.signupgenius.com/myaccount)
-1. Under `Items I Signed Up For`, find the reservation you want to cancel and click the `x` icon\
-   <img src=https://github.com/jimsong/memo/blob/main/images/sug-signup-cancel.png width=743px>
-1. On the confirmation page, click `YES - DELETE`
+
 
 # Give someone your reservation
-To give someone your reservation, you must be [logged in](#logging-in). Note that the reservation will still count against your signup limit.
+To give someone your reservation, you must be [logged in](#logging-in). Using a computer is highly recommended as the steps are much simpler than with a phone browser. Note that the reservation will still count against **your** signup limit.
 
 ## Mobile browser
 1. Make sure you are [logged in](#logging-in)
